@@ -1,0 +1,1 @@
+var e=/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g;function t(t){return t.replace(e,``).replace(/[إأآٱ]/g,`ا`).replace(/ة/g,`ه`).replace(/ى/g,`ي`).replace(/ؤ/g,`و`).replace(/ئ/g,`ي`).replace(/ﷺ|عليه السلام|رضي الله عنه|رحمه الله/g,``).replace(/[^\p{L}\p{N}\s]/gu,` `).replace(/\s+/g,` `).trim().toLowerCase()}var n=e=>e.replace(/\u0640/g,``);export{n,t};

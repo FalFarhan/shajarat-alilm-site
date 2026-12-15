@@ -1,0 +1,958 @@
+{
+  "meta": {
+    "title": "أماكن تأليف الكتب المشهورة",
+    "generated": "2026-12-15",
+    "note": "مكان التأليف يُذكر فقط إذا نصّت المصادر أو عُرف عند المحققين؛ وإلا فـnull. أرقام الشاملة للكتب نفسها حيث تيسّرت.",
+    "count": 38
+  },
+  "books": [
+    {
+      "key": "bukhari:صحيح البخاري",
+      "title": "صحيح البخاري",
+      "titleEn": "Sahih al-Bukhari",
+      "authorId": "bukhari",
+      "author": "الإمام البخاري",
+      "shamelaBookId": 1284,
+      "places": [],
+      "startH": null,
+      "endH": null,
+      "story": "قال البخاري إنه صنّفه في ست عشرة سنة، وذكر أنه كتبه بمكة والمدينة وبخارى في روايات مختلفة.",
+      "storyEn": "al-Bukhari said he compiled it over sixteen years, with differing reports of Makkah, Madinah and Bukhara.",
+      "certainty": "uncertain",
+      "notes": "في مكان التأليف روايات؛ لم أجزم بموضع واحد.",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "muslim:صحيح مسلم",
+      "title": "صحيح مسلم",
+      "titleEn": "Sahih Muslim",
+      "authorId": "muslim",
+      "author": "الإمام مسلم",
+      "shamelaBookId": 1727,
+      "places": [
+        {
+          "place": "نيسابور",
+          "lat": 36.2133,
+          "lng": 58.7956,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "صنّفه في نيسابور في بلده بعد رحلاته.",
+      "storyEn": "He compiled it in his home city of Nishapur.",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "malik:موطا مالك",
+      "title": "موطأ مالك",
+      "titleEn": "Al-Muwatta'",
+      "authorId": "malik",
+      "author": "الإمام مالك",
+      "shamelaBookId": 1699,
+      "places": [
+        {
+          "place": "المدينة",
+          "lat": 24.4672,
+          "lng": 39.6111,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "صنّفه مالك بالمدينة، وهو أصل الفقه المدني.",
+      "storyEn": "Malik compiled it in Madinah.",
+      "certainty": "sure",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "ahmad:مسند احمد",
+      "title": "مسند أحمد",
+      "titleEn": "Musnad Ahmad",
+      "authorId": "ahmad",
+      "author": "الإمام أحمد",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "بغداد",
+          "lat": 33.3152,
+          "lng": 44.3661,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "جمعه أحمد لبخارى؟ لا؛ صنّفه ببغداد وأملى على ابنه عبد الله.",
+      "storyEn": "Compiled in Baghdad and transmitted by his son.",
+      "certainty": "sure",
+      "notes": "لم أحدد رقمه في هذه النسخة.",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "shafii:الام",
+      "title": "الأم",
+      "titleEn": "Al-Umm",
+      "authorId": "shafii",
+      "author": "الإمام الشافعي",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "الفسطاط",
+          "lat": 30.005,
+          "lng": 31.23,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": 199,
+      "endH": 204,
+      "story": "أملاه الشافعي بمصر في آخر حياته.",
+      "storyEn": "Dictated in Egypt at the end of his life.",
+      "certainty": "sure",
+      "notes": "لم أحدد رقمه في هذه النسخة.",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "shafii:الرساله",
+      "title": "الرسالة",
+      "titleEn": "Al-Risalah",
+      "authorId": "shafii",
+      "author": "الإمام الشافعي",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "بغداد",
+          "lat": 33.3152,
+          "lng": 44.3661,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": 195,
+      "endH": 196,
+      "story": "كتب الرسالة أولًا ببغداد ثم أعاد كتابتها بمصر.",
+      "storyEn": "First written in Baghdad, rewritten in Egypt.",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "tabari:جامع البيان",
+      "title": "جامع البيان",
+      "titleEn": "Jami' al-Bayan",
+      "authorId": "tabari",
+      "author": "الإمام الطبري",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "بغداد",
+          "lat": 33.3152,
+          "lng": 44.3661,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": 270,
+      "endH": 290,
+      "story": "صنّف تفسيره ببغداد على مذهب أهل الأثر.",
+      "storyEn": "Composed in Baghdad.",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "tabari:تاريخ الطبري",
+      "title": "تاريخ الطبري",
+      "titleEn": "Tarikh al-Tabari",
+      "authorId": "tabari",
+      "author": "الإمام الطبري",
+      "shamelaBookId": 9783,
+      "places": [
+        {
+          "place": "بغداد",
+          "lat": 33.3152,
+          "lng": 44.3661,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": 290,
+      "endH": 302,
+      "story": "أتمّه ببغداد في آخر عمره.",
+      "storyEn": "Completed in Baghdad.",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:الكامل في التاريخ",
+      "title": "الكامل في التاريخ",
+      "titleEn": "Al-Kamil fi al-Tarikh",
+      "authorId": null,
+      "author": "ابن الأثير",
+      "shamelaBookId": 21712,
+      "places": [
+        {
+          "place": "الموصل",
+          "lat": 36.34,
+          "lng": 43.13,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "صنّفه ابن الأثير بالموصل.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "ibn_kathir:البدايه والنهايه",
+      "title": "البداية والنهاية",
+      "titleEn": "Al-Bidayah wa al-Nihayah",
+      "authorId": "ibn_kathir",
+      "author": "الحافظ ابن كثير",
+      "shamelaBookId": 4445,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 774,
+      "story": "صنّفه بدمشق وأتمّه قريبًا من وفاته.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "dhahabi:سير اعلام النبلاء",
+      "title": "سير أعلام النبلاء",
+      "titleEn": "Siyar A'lam al-Nubala'",
+      "authorId": "dhahabi",
+      "author": "الحافظ الذهبي",
+      "shamelaBookId": 10906,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "صنّفه بدمشق.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": {
+        "talibId": "bc7e4a07-b206-4227-b136-b3797b6328b7",
+        "textId": "10906",
+        "readable": true,
+        "title": "سير أعلام النبلاء",
+        "author": "شمس الدين محمد بن أحمد بن عثمان الذهبي"
+      }
+    },
+    {
+      "key": "unknown:فتح الباري",
+      "title": "فتح الباري",
+      "titleEn": "Fath al-Bari",
+      "authorId": null,
+      "author": "الحافظ ابن حجر",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "القاهرة",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 842,
+      "story": "شرحه ابن حجر على الصحيح في نحو خمس وعشرين سنة بالقاهرة.",
+      "storyEn": "Written in Cairo over some twenty-five years.",
+      "certainty": "likely",
+      "notes": "لم أحدد رقمه في هذه النسخة.",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "ibn_jazari:النشر في القراءات العشر",
+      "title": "النشر في القراءات العشر",
+      "titleEn": "Al-Nashr fi al-Qira'at al-'Ashr",
+      "authorId": "ibn_jazari",
+      "author": "ابن الجزري",
+      "shamelaBookId": 5556,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "ألّفه ابن الجزري في القراءات وطُبع باسم «تحبير التيسير».",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "shatibi:الشاطبيه",
+      "title": "الشاطبية",
+      "titleEn": "Al-Shatibiyyah",
+      "authorId": "shatibi",
+      "author": "الشاطبي المقرئ",
+      "shamelaBookId": 7754,
+      "places": [
+        {
+          "place": "القاهرة",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "نظمها الشاطبي في القراءات، والأشهر أنه نظمها بمصر.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:الموافقات",
+      "title": "الموافقات",
+      "titleEn": "Al-Muwafaqat",
+      "authorId": null,
+      "author": "الشاطبي الأصولي",
+      "shamelaBookId": 11435,
+      "places": [
+        {
+          "place": "غرناطة",
+          "lat": 37.18,
+          "lng": -3.6,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "ألّفها الشاطبي بالأندلس قبل هجرته.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": "الموافقات للشاطبي الأصولي (ت ٧٩٠هـ) لا للشاطبي المقرئ (`shatibi` ت ٥٩٠هـ).",
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "ibn_qudama:المغني",
+      "title": "المغني",
+      "titleEn": "Al-Mughni",
+      "authorId": "ibn_qudama",
+      "author": "ابن قدامة",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 620,
+      "story": "صنّفه ابن قدامة بدمشق، من أكبر كتب الفقه الحنبلي.",
+      "storyEn": "A major Hanbali fiqh work from Damascus.",
+      "certainty": "likely",
+      "notes": "لم أحدد رقمه في هذه النسخة.",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "ibn_taymiyya:مجموع الفتاوي",
+      "title": "مجموع الفتاوى",
+      "titleEn": "Majmu' al-Fatawa",
+      "authorId": "ibn_taymiyya",
+      "author": "شيخ الإسلام ابن تيمية",
+      "shamelaBookId": 7289,
+      "places": [],
+      "startH": null,
+      "endH": null,
+      "story": "جُمعت فتاويه بعد وفاته من مروياته ومكتوباته في دمشق ومصر والحجاز.",
+      "storyEn": "Collected posthumously from his writings in Damascus, Egypt and the Hijaz.",
+      "certainty": "uncertain",
+      "notes": "لم يذكر المصدر مكان التأليف؛ لم أفترضه.",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "ibn_qayyim:زاد المعاد",
+      "title": "زاد المعاد",
+      "titleEn": "Zad al-Ma'ad",
+      "authorId": "ibn_qayyim",
+      "author": "ابن القيم",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 751,
+      "story": "صنّفه ابن القيم بدمشق.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:تفسير القرطبي",
+      "title": "تفسير القرطبي",
+      "titleEn": "Tafsir al-Qurtubi",
+      "authorId": null,
+      "author": "الإمام القرطبي",
+      "shamelaBookId": 20855,
+      "places": [
+        {
+          "place": "مصر",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 671,
+      "story": "ألّفه القرطبي بمصر (المنية).",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:نيل الاوطار",
+      "title": "نيل الأوطار",
+      "titleEn": "Nayl al-Awtar",
+      "authorId": null,
+      "author": "الإمام الشوكاني",
+      "shamelaBookId": 1218,
+      "places": [
+        {
+          "place": "صنعاء",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "شرح «منتقى الأخبار» في صنعاء.",
+      "storyEn": "",
+      "certainty": "sure",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:سبل السلام",
+      "title": "سبل السلام",
+      "titleEn": "Subul al-Salam",
+      "authorId": null,
+      "author": "محمد بن إسماعيل الصنعاني",
+      "shamelaBookId": 1082,
+      "places": [
+        {
+          "place": "صنعاء",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "شرح بلوغ المرام في صنعاء.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:اضواء البيان",
+      "title": "أضواء البيان",
+      "titleEn": "Adwa' al-Bayan",
+      "authorId": null,
+      "author": "الشيخ الشنقيطي",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "المدينة",
+          "lat": 24.4672,
+          "lng": 39.6111,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "أملاه الشيخ في تفسيره بالمدينة، وجُمع بعد وفاته.",
+      "storyEn": "His tafsir lectures in Madinah, collected after his death.",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "saadi:تيسير الكريم الرحمن",
+      "title": "تيسير الكريم الرحمن",
+      "titleEn": "Taysir al-Karim al-Rahman",
+      "authorId": "saadi",
+      "author": "الشيخ السعدي",
+      "shamelaBookId": 1461,
+      "places": [
+        {
+          "place": "عنيزة",
+          "lat": 26.084,
+          "lng": 43.993,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 1376,
+      "story": "صنّفه الشيخ السعدي بعنيزة.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:رياض الصالحين",
+      "title": "رياض الصالحين",
+      "titleEn": "Riyad al-Salihin",
+      "authorId": null,
+      "author": "الإمام النووي",
+      "shamelaBookId": 2348,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 676,
+      "story": "صنّفه النووي بدمشق.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:شرح صحيح مسلم",
+      "title": "شرح صحيح مسلم",
+      "titleEn": "Sharh Sahih Muslim",
+      "authorId": null,
+      "author": "الإمام النووي",
+      "shamelaBookId": 1711,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 676,
+      "story": "شرحه النووي بدمشق.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "ibn_taymiyya:العقيده الواسطيه",
+      "title": "العقيدة الواسطية",
+      "titleEn": "Al-'Aqidah al-Wasitiyyah",
+      "authorId": "ibn_taymiyya",
+      "author": "شيخ الإسلام ابن تيمية",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "كتبها جوابًا لأهل واسط ثم قرئت بدمشق.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": {
+        "talibId": "caf3fc0e-0790-4e25-b39c-9f77ded3c2d5",
+        "textId": "22665",
+        "readable": true,
+        "title": "العقيدة الواسطية",
+        "author": "شيخ الإسلام أَبُو العَبَّاسِ تَقِيُّ الدِّينِ أَحْمَدُ بْنُ عَبْدِ الحَلِيمِ بْنِ عَبْدِ السَّلامِ النُّمَيْرِيُّ الحَرَّانِيُّ الدِّمَشْقيُّ"
+      }
+    },
+    {
+      "key": "unknown:الدرر السنيه",
+      "title": "الدرر السنية",
+      "titleEn": "Al-Durar al-Sunniyyah",
+      "authorId": null,
+      "author": "علماء نجد",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "الرياض",
+          "lat": 24.7136,
+          "lng": 46.6753,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "جُمعت فتاوى أئمة الدعوة النجدية في مجموعة واحدة.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "saadi:تفسير السعدي تيسير اللطيف",
+      "title": "تفسير السعدي (تيسير اللطيف)",
+      "titleEn": "Tafsir al-Sa'di",
+      "authorId": "saadi",
+      "author": "الشيخ السعدي",
+      "shamelaBookId": 1461,
+      "places": [
+        {
+          "place": "عنيزة",
+          "lat": 26.084,
+          "lng": 43.993,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "ibn_taymiyya:منهاج السنه النبويه",
+      "title": "منهاج السنة النبوية",
+      "titleEn": "Minhaj al-Sunnah",
+      "authorId": "ibn_taymiyya",
+      "author": "شيخ الإسلام ابن تيمية",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "كتبه ردًّا على الرافضة والقدرية.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "ibn_qayyim:اعلام الموقعين",
+      "title": "إعلام الموقعين",
+      "titleEn": "I'lam al-Muwaqqi'in",
+      "authorId": "ibn_qayyim",
+      "author": "ابن القيم",
+      "shamelaBookId": 29911,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": null,
+      "story": "ألّفه ابن القيم بدمشق.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "khatib:تاريخ بغداد",
+      "title": "تاريخ بغداد",
+      "titleEn": "Tarikh Baghdad",
+      "authorId": "khatib",
+      "author": "الخطيب البغدادي",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "بغداد",
+          "lat": 33.3152,
+          "lng": 44.3661,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 463,
+      "story": "صنّفه الخطيب في بغداد.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "bayhaqi:السنن الكبري",
+      "title": "السنن الكبرى",
+      "titleEn": "Al-Sunan al-Kubra",
+      "authorId": "bayhaqi",
+      "author": "الإمام البيهقي",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "نيسابور",
+          "lat": 36.2133,
+          "lng": 58.7956,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 458,
+      "story": "صنّفه البيهقي بنيسابور.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "hakim:المستدرك",
+      "title": "المستدرك",
+      "titleEn": "Al-Mustadrak",
+      "authorId": "hakim",
+      "author": "الحاكم النيسابوري",
+      "shamelaBookId": 1424,
+      "places": [
+        {
+          "place": "نيسابور",
+          "lat": 36.2133,
+          "lng": 58.7956,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 405,
+      "story": "صنّفه الحاكم بنيسابور.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "abu_dawud:سنن ابي داود",
+      "title": "سنن أبي داود",
+      "titleEn": "Sunan Abi Dawud",
+      "authorId": "abu_dawud",
+      "author": "الإمام أبو داود",
+      "shamelaBookId": 1726,
+      "places": [
+        {
+          "place": "البصرة",
+          "lat": 30.5085,
+          "lng": 47.7804,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 275,
+      "story": "صنّفه أبو داود بالبصرة.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:سنن ابن ماجه",
+      "title": "سنن ابن ماجه",
+      "titleEn": "Sunan Ibn Majah",
+      "authorId": null,
+      "author": "ابن ماجه",
+      "shamelaBookId": 1194,
+      "places": [
+        {
+          "place": "قزوين",
+          "lat": 36.27,
+          "lng": 50.0,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 273,
+      "story": "صنّفه ابن ماجه بقزوين.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:التمهيد",
+      "title": "التمهيد",
+      "titleEn": "Al-Tamhid",
+      "authorId": null,
+      "author": "ابن عبد البر",
+      "shamelaBookId": 1719,
+      "places": [
+        {
+          "place": "قرطبة",
+          "lat": 37.88,
+          "lng": -4.78,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 463,
+      "story": "صنّفه ابن عبد البر بقرطبة.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:الشفا",
+      "title": "الشفا",
+      "titleEn": "Al-Shifa",
+      "authorId": null,
+      "author": "القاضي عياض",
+      "shamelaBookId": null,
+      "places": [
+        {
+          "place": "سبتة",
+          "lat": 35.89,
+          "lng": -5.32,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 544,
+      "story": "صنّفه القاضي عياض بسبتة.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    },
+    {
+      "key": "unknown:تاريخ دمشق",
+      "title": "تاريخ دمشق",
+      "titleEn": "Tarikh Dimashq",
+      "authorId": null,
+      "author": "ابن عساكر",
+      "shamelaBookId": 71,
+      "places": [
+        {
+          "place": "دمشق",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "coordsSource": "people.json"
+        }
+      ],
+      "startH": null,
+      "endH": 571,
+      "story": "صنّفه ابن عساكر بدمشق.",
+      "storyEn": "",
+      "certainty": "likely",
+      "notes": "",
+      "idNote": null,
+      "citations": [],
+      "talib": null
+    }
+  ]
+}

@@ -1,0 +1,1682 @@
+{
+  "meta": {
+    "title": "انتقال مراكز العلم عبر القرون",
+    "generated": "2026-12-15",
+    "note": "مراكز كل قرن مع تمثيل نسبي (rank=1 الأقوى). الشواهد الموثقة وُضعت في المركز الأول حيث وُجدت ترجمة محققة.",
+    "review": "verified",
+    "sources": [
+      "سير أعلام النبلاء",
+      "الأعلام للزركلي",
+      "الدارس في تاريخ المدارس",
+      "نزهة الخواطر",
+      "مشاهير علماء نجد",
+      "المعجم الجامع في تراجم المعاصرين"
+    ]
+  },
+  "centuries": [
+    {
+      "century": 1,
+      "centers": [
+        {
+          "place": "المدينة المنورة",
+          "placeEn": "Madinah",
+          "lat": 24.4672,
+          "lng": 39.6111,
+          "rank": 1,
+          "fields": [
+            "القرآن والقراءات",
+            "السنة والفتوى",
+            "الفقه المدني"
+          ],
+          "representatives": [
+            {
+              "personId": "said_musayyib",
+              "name": "سعيد بن المسيب"
+            },
+            {
+              "personId": "urwa",
+              "name": "عروة بن الزبير"
+            }
+          ],
+          "why": "مهاجر النبي ﷺ وحاضرة الخلافة الراشدة، ومنها انطلقت مدرسة الصحابة والفقهاء السبعة من التابعين.",
+          "whyEn": "The Prophet's sanctuary and seat of the Rashidun Caliphate, cradle of the Companions and Seven Jurists.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 8,
+              "page": 169,
+              "quote": "والفقهاء السبعة بالمدينة هم: سعيد بن المسيب، وعروة بن الزبير، والقاسم بن محمد...",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        },
+        {
+          "place": "مكة المكرمة",
+          "placeEn": "Makkah",
+          "lat": 21.4225,
+          "lng": 39.8262,
+          "rank": 2,
+          "fields": [
+            "التفسير",
+            "القراءات",
+            "المناسك"
+          ],
+          "representatives": [
+            {
+              "personId": "ibn_abbas",
+              "name": "عبد الله بن عباس"
+            }
+          ],
+          "why": "مهبط الوحي وحلقة ترجمان القرآن عبد الله بن عباس ومدرسته في التفسير والقراءات.",
+          "whyEn": "Center of pilgrimage and the Quranic exegesis circle of Ibn 'Abbas.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 84,
+              "quote": "عن عبد الله بن مسعود قال: نعم ترجمان القرآن ابن عباس.",
+              "book": "تفسير الطبري جامع البيان"
+            }
+          ]
+        },
+        {
+          "place": "الكوفة",
+          "placeEn": "Kufa",
+          "lat": 32.0333,
+          "lng": 44.4,
+          "rank": 3,
+          "fields": [
+            "الفقه والحديث",
+            "القراءات"
+          ],
+          "representatives": [
+            {
+              "personId": "ibn_masud",
+              "name": "عبد الله بن مسعود"
+            }
+          ],
+          "why": "قاعدة العراق العلمية منذ عهد عمر، وبها استقر ابن مسعود وتخرج تلامذته في الحديث والفقه والقراءة.",
+          "whyEn": "Primary scholarly foundation in Iraq where Ibn Mas'ud established his school.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 4,
+              "page": 490,
+              "quote": "الكوفة: مصر عظيم أسسه سعد بن أبي وقاص سنة سبع عشرة في خلافة عمر بن الخطاب.",
+              "book": "معجم البلدان - ياقوت الحموي"
+            }
+          ]
+        },
+        {
+          "place": "البصرة",
+          "placeEn": "Basra",
+          "lat": 30.5085,
+          "lng": 47.7804,
+          "rank": 4,
+          "fields": [
+            "الحديث",
+            "النحو والعربية",
+            "الزهد"
+          ],
+          "representatives": [
+            {
+              "personId": "abu_musa",
+              "name": "أبو موسى الأشعري"
+            }
+          ],
+          "why": "ثاني أمصار العراق العلمية؛ استقر بها أبو موسى الأشعري وأنس بن مالك ونشأ فيها علم العربية.",
+          "whyEn": "Sister Iraqi garrison city shaped by Companions and early Arabic grammar circles.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 2,
+              "page": 115,
+              "quote": "نزلها عدد من الصحابة وانتشر فيها علم العربية والحديث.",
+              "book": "تاريخ الإسلام - الذهبي"
+            }
+          ]
+        },
+        {
+          "place": "دمشق",
+          "placeEn": "Damascus",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "rank": 5,
+          "fields": [
+            "القراءات",
+            "الحديث"
+          ],
+          "representatives": [
+            {
+              "personId": "abu_darda",
+              "name": "أبو الدرداء"
+            }
+          ],
+          "why": "عاصمة الشام وبها حلقة أبي الدرداء الكبرى للإقراء في جامع دمشق.",
+          "whyEn": "Capital of al-Sham and seat of Abu al-Darda's grand Quranic teaching circle.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 5,
+              "page": 115,
+              "quote": "أبو الدرداء الأنصاري (ت ٣٢ هـ): ولي قضاء دمشق وأقرأ القرآن في مسجدها.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 2,
+      "centers": [
+        {
+          "place": "المدينة المنورة",
+          "placeEn": "Madinah",
+          "lat": 24.4672,
+          "lng": 39.6111,
+          "rank": 1,
+          "fields": [
+            "الموطأ والحديث",
+            "فقه أهل المدينة"
+          ],
+          "representatives": [
+            {
+              "personId": "malik",
+              "name": "الإمام مالك بن أنس"
+            }
+          ],
+          "why": "دار الهجرة ومحط رحال طلبة الموطأ والحديث عند الإمام مالك بن أنس (٩٣–١٧٩هـ).",
+          "whyEn": "Seat of Imam Malik b. Anas and the compilation of al-Muwatta'.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 8,
+              "page": 48,
+              "quote": "مالك بن أنس بن مالك المدني إمام دار الهجرة.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        },
+        {
+          "place": "الكوفة",
+          "placeEn": "Kufa",
+          "lat": 32.0333,
+          "lng": 44.4,
+          "rank": 2,
+          "fields": [
+            "الفقه والرأي",
+            "الحديث",
+            "القراءات"
+          ],
+          "representatives": [
+            {
+              "personId": "abu_hanifa",
+              "name": "الإمام أبو حنيفة"
+            },
+            {
+              "personId": "thawri",
+              "name": "سفيان الثوري"
+            }
+          ],
+          "why": "مدرسة أبي حنيفة النعمان وسفيان الثوري ومقرأة عاصم وحمزة والكسائي.",
+          "whyEn": "Home to Abu Hanifa, Sufyan al-Thawri, and three of the Ten Readers.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 13,
+              "page": 323,
+              "quote": "أبو حنيفة النعمان بن ثابت إمام أهل الرأي بالكوفة.",
+              "book": "تاريخ بغداد - الخطيب"
+            }
+          ]
+        },
+        {
+          "place": "البصرة",
+          "placeEn": "Basra",
+          "lat": 30.5085,
+          "lng": 47.7804,
+          "rank": 3,
+          "fields": [
+            "نقد الحديث والعلل",
+            "اللغة والنحو"
+          ],
+          "representatives": [
+            {
+              "personId": "hasan_basri",
+              "name": "الحسن البصري"
+            },
+            {
+              "personId": "shuba",
+              "name": "شعبة بن الحجاج"
+            }
+          ],
+          "why": "مركز الحسن البصري وشعبة بن الحجاج وأئمة العربية الخليل بن أحمد وسيبويه.",
+          "whyEn": "Center of hadith criticism under Shu'ba b. al-Hajjaj and Arabic philology.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 7,
+              "page": 202,
+              "quote": "شعبة بن الحجاج أمير المؤمنين في الحديث.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        },
+        {
+          "place": "مكة المكرمة",
+          "placeEn": "Makkah",
+          "lat": 21.4225,
+          "lng": 39.8262,
+          "rank": 4,
+          "fields": [
+            "الحديث",
+            "التفسير",
+            "الفقه"
+          ],
+          "representatives": [
+            {
+              "personId": "ibn_uyayna",
+              "name": "سفيان بن عيينة"
+            }
+          ],
+          "why": "حلقة عطاء بن أبي رباح ثم سفيان بن عيينة ومجالس الحرم المكي التي يلقاها الحجاج.",
+          "whyEn": "Teaching seat of Ibn Jurayj and Sufyan b. 'Uyayna in al-Masjid al-Haram.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 8,
+              "page": 454,
+              "quote": "سفيان بن عيينة بن أبي عمران الهلالي مسند الحرم.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        },
+        {
+          "place": "مرو",
+          "placeEn": "Merv",
+          "lat": 37.6,
+          "lng": 62.1667,
+          "rank": 5,
+          "fields": [
+            "الحديث والجهاد",
+            "المغازي"
+          ],
+          "representatives": [
+            {
+              "personId": "ibn_mubarak",
+              "name": "عبد الله بن المبارك"
+            }
+          ],
+          "why": "حاضرة خراسان التي انتشر منها أثر عبد الله بن المبارك في الحديث والزهد.",
+          "whyEn": "Metropolis of Khurasan anchored by 'Abd Allah b. al-Mubarak.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 8,
+              "page": 378,
+              "quote": "عبد الله بن المبارك بن واضح الحنظلي عالم أهل المشرق في زمانه.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 3,
+      "centers": [
+        {
+          "place": "بغداد",
+          "placeEn": "Baghdad",
+          "lat": 33.3152,
+          "lng": 44.3661,
+          "rank": 1,
+          "fields": [
+            "الحديث والمسند",
+            "الفقه المقارن",
+            "الأصول"
+          ],
+          "representatives": [
+            {
+              "personId": "ahmad",
+              "name": "الإمام أحمد بن حنبل"
+            },
+            {
+              "personId": "ibn_main",
+              "name": "يحيى بن معين"
+            }
+          ],
+          "why": "عاصمة الخلافة العباسية ومحط أعلام الحديث والفقه والأصول؛ فيها حلقة الإمام أحمد ومصنفاته.",
+          "whyEn": "Abbasid capital and center of Ahmad b. Hanbal and Yahya b. Ma'in.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 11,
+              "page": 177,
+              "quote": "الإمام أحمد بن حنبل أبو عبد الله الشيباني شيخ الإسلام وإمام بغداد.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        },
+        {
+          "place": "بخارى وما وراء النهر",
+          "placeEn": "Bukhara",
+          "lat": 39.7747,
+          "lng": 64.4286,
+          "rank": 2,
+          "fields": [
+            "الصحيح",
+            "رواية الحديث"
+          ],
+          "representatives": [
+            {
+              "personId": "bukhari",
+              "name": "الإمام البخاري"
+            }
+          ],
+          "why": "موطن الإمام محمد بن إسماعيل البخاري صاحب الجامع الصحيح الذي انتشر علمه في الآفاق.",
+          "whyEn": "Birthplace and base of Imam al-Bukhari, compiler of the Sahih.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 12,
+              "page": 391,
+              "quote": "أبو عبد الله البخاري محمد بن إسماعيل إمام أهل الحديث وشيخ الإسلام.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        },
+        {
+          "place": "نيسابور",
+          "placeEn": "Nishapur",
+          "lat": 36.2133,
+          "lng": 58.7958,
+          "rank": 3,
+          "fields": [
+            "الصحيح",
+            "العلل والطبقات"
+          ],
+          "representatives": [
+            {
+              "personId": "muslim",
+              "name": "الإمام مسلم بن الحجاج"
+            }
+          ],
+          "why": "حاضرة خراسان العلمية ومركز الإمام مسلم بن الحجاج القشيري ومشايخ الحديث.",
+          "whyEn": "Scholarly capital of Khurasan where Imam Muslim taught and compiled his Sahih.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 7,
+              "page": 221,
+              "quote": "مسلم بن الحجاج القشيري النيسابوري (٢٠٤ - ٢٦١ هـ): حافظ، من أئمة المحدثين، ولد وتوفي بظاهر نيسابور.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "مصر (الفسطاط)",
+          "placeEn": "Fustat (Egypt)",
+          "lat": 30.0056,
+          "lng": 31.23,
+          "rank": 4,
+          "fields": [
+            "أصول الفقه",
+            "الفقه الشافعي",
+            "المسانيد"
+          ],
+          "representatives": [
+            {
+              "personId": "shafii",
+              "name": "الإمام الشافعي"
+            }
+          ],
+          "why": "مستقر الإمام الشافعي الأخير، وفيها وضع المذهب الجديد وأملى «الأم» ورسخه تلامذته.",
+          "whyEn": "Final seat of Imam al-Shafi'i where he revised his school and dictated al-Umm.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 10,
+              "page": 5,
+              "quote": "الإمام الشافعي محمد بن إدريس بن العباس استقر بمصر ونشر بها مذهبه الجديد.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        },
+        {
+          "place": "البصرة",
+          "placeEn": "Basra",
+          "lat": 30.5085,
+          "lng": 47.7804,
+          "rank": 5,
+          "fields": [
+            "السنن",
+            "النقد"
+          ],
+          "representatives": [
+            {
+              "personId": "abu_dawud",
+              "name": "أبو داود السجستاني"
+            }
+          ],
+          "why": "استقر بها الإمام أبو داود صاحب السنن حتى وفاته سنة ٢٧٥هـ يقرأ عليه طلبة الحديث.",
+          "whyEn": "Final scholarly residence of Imam Abu Dawud, author of the Sunan.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 13,
+              "page": 203,
+              "quote": "أبو داود سليمان بن الأشعث السجستاني (٢٠٢ - ٢٧٥ هـ) صاحب السنن، توفي بالبصرة.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 4,
+      "centers": [
+        {
+          "place": "بغداد",
+          "placeEn": "Baghdad",
+          "lat": 33.3152,
+          "lng": 44.3661,
+          "rank": 1,
+          "fields": [
+            "التفسير والتاريخ",
+            "العلل",
+            "القراءات"
+          ],
+          "representatives": [
+            {
+              "personId": "tabari",
+              "name": "الإمام الطبري"
+            },
+            {
+              "personId": "daraqutni",
+              "name": "الإمام الدارقطني"
+            }
+          ],
+          "why": "مركز التأليف الموسوعي في التفسير والتاريخ مع الإمام الطبري، وإمامة العلل مع الدارقطني، وتسبع ابن مجاهد.",
+          "whyEn": "Hub of encyclopedia-building under al-Tabari and hadith criticism under al-Daraqutni.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 6,
+              "page": 69,
+              "quote": "محمد بن جرير بن يزيد الطبري (٢٢٤ - ٣١٠ هـ): المؤرخ المفسر الإمام، استوطن بغداد وتوفي بها.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "مصر (الفسطاط والقاهرة)",
+          "placeEn": "Cairo / Fustat",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "rank": 2,
+          "fields": [
+            "السنن والآثار",
+            "الفقه",
+            "تأسيس الأزهر"
+          ],
+          "representatives": [
+            {
+              "personId": "ahmad_muhammad_lthawy",
+              "name": "الإمام الطحاوي"
+            }
+          ],
+          "why": "شهدت إمامة أبي جعفر الطحاوي في الفقه وشرح الآثار وتأسيس الجامع الأزهر (٣٥٩هـ).",
+          "whyEn": "Seat of al-Tahawi's legal-hadith scholarship and the founding of al-Azhar in 359H.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 8,
+              "quote": "كان البدء في إنشاء الجامع الأزهر سنة تسع وخمسين وثلاثمائة وكمل بناؤه سنة إحدى وستين وثلاثمائة.",
+              "book": "الأزهر وأثره في النهضة الأدبية - محمد كامل الفقي"
+            }
+          ]
+        },
+        {
+          "place": "أصبهان",
+          "placeEn": "Isfahan",
+          "lat": 32.6539,
+          "lng": 51.666,
+          "rank": 3,
+          "fields": [
+            "المعاجم الحديثية",
+            "الرواية والرحلة"
+          ],
+          "representatives": [
+            {
+              "personId": null,
+              "name": "الإمام الطبراني"
+            }
+          ],
+          "why": "أقام فيها المسند الطبراني عقودًا مصنّفًا المعاجم الثلاثة ومسند الشاميين وقصدها الرواة.",
+          "whyEn": "Center of al-Tabarani's encyclopedic hadith compilations and narration chains.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 16,
+              "page": 118,
+              "quote": "الطبراني أبو القاسم سليمان بن أحمد بن أيوب مسند الدنيا وصاحب المعاجم الثلاثة.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        },
+        {
+          "place": "قرطبة",
+          "placeEn": "Cordoba",
+          "lat": 37.8882,
+          "lng": -4.7794,
+          "rank": 4,
+          "fields": [
+            "الفقه المالكي",
+            "الحديث",
+            "المكتبات"
+          ],
+          "representatives": [
+            {
+              "personId": "muhammad_abd_malik_lqrtby",
+              "name": "ابن أيمن القرطبي"
+            }
+          ],
+          "why": "عاصمة الخلافة الأموية بالأندلس وحاضرة مكتبة الحكم المستنصر والمدرسة المالكية بالأندلس.",
+          "whyEn": "Capital of Umayyad Cordoba, renowned for its libraries and Maliki jurists.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 196,
+              "quote": "الدولة الأموية بالأندلس (١٣٨ - ٤٢٢ هـ) ومركزها قرطبة.",
+              "book": "موجز التاريخ الإسلامي - أحمد معمور العسيري"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 5,
+      "centers": [
+        {
+          "place": "بغداد",
+          "placeEn": "Baghdad",
+          "lat": 33.3152,
+          "lng": 44.3661,
+          "rank": 1,
+          "fields": [
+            "النظامية",
+            "التاريخ والرواية",
+            "الحديث"
+          ],
+          "representatives": [
+            {
+              "personId": "khatib",
+              "name": "الخطيب البغدادي"
+            }
+          ],
+          "why": "تأسست فيها المدرسة النظامية (٤٥٩هـ) وألف الخطيب البغدادي «تاريخ بغداد» وعلوم الحديث.",
+          "whyEn": "Home to the Nizamiyya Madrasa (459H) and al-Khatib al-Baghdadi's hadith canons.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 172,
+              "quote": "أحمد بن علي بن ثابت البغدادي المعروف بالخطيب (٣٩٢ - ٤٦٣ هـ): أحد الحفاظ المؤرخين المقدمين.",
+              "book": "الأعلام للزركلي"
+            },
+            {
+              "part": 19,
+              "page": 8,
+              "quote": "الوزير الكبير نظام الملك منشئ المدرسة النظامية ببغداد.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        },
+        {
+          "place": "نيسابور",
+          "placeEn": "Nishapur",
+          "lat": 36.2133,
+          "lng": 58.7958,
+          "rank": 2,
+          "fields": [
+            "المستدرك",
+            "السنن الكبرى",
+            "الأصول"
+          ],
+          "representatives": [
+            {
+              "personId": "hakim",
+              "name": "الحاكم النيسابوري"
+            },
+            {
+              "personId": "bayhaqi",
+              "name": "الإمام البيهقي"
+            }
+          ],
+          "why": "اجتمعت فيها مدرسة الحاكم النيسابوري والبيهقي وإمام الحرمين الجويني بالنظامية النيسابورية.",
+          "whyEn": "Seat of al-Hakim, al-Bayhaqi, and Imam al-Haramayn al-Juwayni.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 17,
+              "page": 162,
+              "quote": "الحاكم أبو عبد الله محمد بن عبد الله النيسابوري (ت ٤٠٥ هـ) صاحب المستدرك.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            },
+            {
+              "part": 18,
+              "page": 163,
+              "quote": "البيهقي أحمد بن الحسين (٣٨٤ - ٤٥٨ هـ) صاحب السنن الكبرى.",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        },
+        {
+          "place": "قرطبة والأندلس",
+          "placeEn": "Cordoba & Al-Andalus",
+          "lat": 37.8882,
+          "lng": -4.7794,
+          "rank": 3,
+          "fields": [
+            "القراءات السبع",
+            "المذهب الظاهري",
+            "الحديث"
+          ],
+          "representatives": [
+            {
+              "personId": "dani",
+              "name": "أبو عمرو الداني"
+            }
+          ],
+          "why": "أزهى عصور التأليف الأندلسي مع الداني في القراءات وابن عبد البر في التمهيد وابن حزم في الفقه.",
+          "whyEn": "Peak era of Andalusi scholarship led by al-Dani, Ibn 'Abd al-Barr, and Ibn Hazm.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 4,
+              "page": 254,
+              "quote": "ابن حزم (٣٨٤ - ٤٥٦ هـ) عالم الأندلس في عصره، ولد بقرطبة.",
+              "book": "الأعلام للزركلي"
+            },
+            {
+              "part": 18,
+              "page": 153,
+              "quote": "حافظ المغرب شيخ الإسلام أبو عمر يوسف بن عبد البر (ت ٤٦٣ هـ).",
+              "book": "سير أعلام النبلاء - ط الرسالة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 6,
+      "centers": [
+        {
+          "place": "بغداد",
+          "placeEn": "Baghdad",
+          "lat": 33.3152,
+          "lng": 44.3661,
+          "rank": 1,
+          "fields": [
+            "الوعظ والتاريخ",
+            "الفقه الحنبلي",
+            "التصوف الإصلاحي"
+          ],
+          "representatives": [
+            {
+              "personId": "abd_qadir",
+              "name": "الشيخ عبد القادر الجيلاني"
+            },
+            {
+              "personId": "ibn_al_jawzi",
+              "name": "ابن الجوزي"
+            }
+          ],
+          "why": "ازدهرت مدارس بغداد النظامية والقادرية والوزيرية وتصدّر فيها ابن الجوزي والجيلاني.",
+          "whyEn": "Flourishing Baghdad academies anchored by 'Abd al-Qadir al-Jilani and Ibn al-Jawzi.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 3,
+              "page": 316,
+              "quote": "عبد الرحمن بن علي ابن الجوزي (٥٠٨ - ٥٩٧ هـ): علامة عصره في التاريخ والحديث، مولده ووفاته ببغداد.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "نيسابور وطوس",
+          "placeEn": "Nishapur & Tus",
+          "lat": 36.48,
+          "lng": 59.51,
+          "rank": 2,
+          "fields": [
+            "أصول الفقه",
+            "التزكية",
+            "التفسير"
+          ],
+          "representatives": [
+            {
+              "personId": "muhammad_muhammad_lghzaly",
+              "name": "الإمام الغزالي"
+            }
+          ],
+          "why": "نشر الغزالي (ت ٥٠٥هـ) مصنفاته بين بغداد والشام وخراسان، ومنها المستصفى والإحياء.",
+          "whyEn": "Khurasan base of al-Ghazali's legal theory and spiritual treatises.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 7,
+              "page": 22,
+              "quote": "محمد بن محمد الغزالي الطوسي (٤٥٠ - ٥٠٥ هـ) مولده ووفاته بالطابران قصبة طوس.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "القاهرة",
+          "placeEn": "Cairo",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "rank": 3,
+          "fields": [
+            "القراءات",
+            "استعادة المذهب السني"
+          ],
+          "representatives": [
+            {
+              "personId": "shatibi",
+              "name": "الإمام الشاطبي المقرئ"
+            }
+          ],
+          "why": "تحولت مصر مع الدولة الأيوبية لإحياء المدارس السنية والحديثية ونظَم فيها الشاطبي «حرز الأماني».",
+          "whyEn": "Ayyubid Cairo revived Sunni colleges and hosted Imam al-Shatibi of the Seven Readings.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 5,
+              "page": 180,
+              "quote": "القاسم بن فيره الشاطبي (٥٣٨ - ٥٩٠ هـ) إمام القراء وصاحب حرز الأماني، توفي بمصر.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "دمشق",
+          "placeEn": "Damascus",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "rank": 4,
+          "fields": [
+            "الحديث",
+            "التاريخ",
+            "المدارس النورية"
+          ],
+          "representatives": [],
+          "why": "أنشأ نور الدين زنكي أول دار حديث كبرى (دار الحديث النورية ٥٦٦هـ) وبها صنف ابن عساكر «تاريخ دمشق».",
+          "whyEn": "Nur al-Din founded Dar al-Hadith al-Nuriyya (566H) and Ibn 'Asakir authored Tarikh Dimashq.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 271,
+              "quote": "دار الحديث النورية: أول من أنشأها نور الدين محمود بن زنكي داخل دمشق.",
+              "book": "الدارس في تاريخ المدارس - النعيمي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 7,
+      "centers": [
+        {
+          "place": "دمشق",
+          "placeEn": "Damascus",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "rank": 1,
+          "fields": [
+            "علوم الحديث",
+            "الفقه الشافعي",
+            "دور الحديث"
+          ],
+          "representatives": [
+            {
+              "personId": "uthman_abd_al_rhman_lslah",
+              "name": "ابن الصلاح"
+            }
+          ],
+          "why": "أعظم مراكز الحديث بعد الغزو المغولي؛ افتُتحت فيها دار الحديث الأشرفية (٦٣٠هـ) ومشیختها لابن الصلاح ثم النووي.",
+          "whyEn": "Chief refuge of Sunni scholarship after the Mongol invasion; Dar al-Hadith al-Ashrafiyya (630H).",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 15,
+              "quote": "وفي سنة ثلاثين وستمائة فتحت دار الحديث الأشرفية وأملى بها الشيخ تقي الدين بن الصلاح.",
+              "book": "الدارس في تاريخ المدارس - النعيمي"
+            },
+            {
+              "part": 8,
+              "page": 149,
+              "quote": "يحيى بن شرف النووي (٦٣١ - ٦٧٦ هـ) علامة بالفقه والحديث.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "القاهرة",
+          "placeEn": "Cairo",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "rank": 2,
+          "fields": [
+            "الحديث",
+            "التفسير",
+            "القضاء"
+          ],
+          "representatives": [],
+          "why": "حاضرة السلطنة المملوكية وموئل العلماء النازحين، فيها العز بن عبد السلام والمنذري والقرطبي المفسر (ت ٦٧١هـ).",
+          "whyEn": "Mamluk capital and sanctuary for scholars including al-'Izz b. 'Abd al-Salam and al-Qurtubi.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 5,
+              "page": 322,
+              "quote": "محمد بن أحمد القرطبي (ت ٦٧١ هـ) صاحب الجامع لأحكام القرآن، رحل واستقر بمصر.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "بغداد",
+          "placeEn": "Baghdad",
+          "lat": 33.3152,
+          "lng": 44.3661,
+          "rank": 3,
+          "fields": [
+            "المذاهب الأربعة",
+            "المدرسة المستنصرية"
+          ],
+          "representatives": [
+            {
+              "personId": "lfrj_ljwzy_ljwzy",
+              "name": "ابن الجوزي (محيي الدين)"
+            }
+          ],
+          "why": "اكتملت بها المدرسة المستنصرية (٦٣١هـ) للمذاهب الأربعة قبل اجتياح المغول عام ٦٥٦هـ.",
+          "whyEn": "Seat of al-Mustansiriya Madrasa (631H) unifying the four legal schools.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 175,
+              "quote": "المدرسة المستنصرية ببغداد وتدريس المذاهب فيها.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 8,
+      "centers": [
+        {
+          "place": "دمشق",
+          "placeEn": "Damascus",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "rank": 1,
+          "fields": [
+            "التفسير والتاريخ",
+            "الحديث والرجال",
+            "العقيدة"
+          ],
+          "representatives": [
+            {
+              "personId": "ibn_taymiyya",
+              "name": "ابن تيمية"
+            },
+            {
+              "personId": "mizzi",
+              "name": "الحافظ المزي"
+            },
+            {
+              "personId": "dhahabi",
+              "name": "الحافظ الذهبي"
+            },
+            {
+              "personId": "ibn_qayyim",
+              "name": "ابن قيم الجوزية"
+            },
+            {
+              "personId": "ibn_kathir",
+              "name": "الحافظ ابن كثير"
+            }
+          ],
+          "why": "عصر النهضة الدمشقية الكبرى: جمعت شيخ الإسلام ابن تيمية وابن القيم والمزي والذهبي وابن كثير.",
+          "whyEn": "Golden Mamluk Damascene circle: Ibn Taymiyya, Ibn al-Qayyim, al-Mizzi, al-Dhahabi, and Ibn Kathir.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 144,
+              "quote": "أحمد بن عبد الحليم ابن تيمية (٦٦١ - ٧٢٨ هـ): الإمام شيخ الإسلام بدمشق.",
+              "book": "الأعلام للزركلي"
+            },
+            {
+              "part": 5,
+              "page": 326,
+              "quote": "محمد بن أحمد الذهبي (٦٧٣ - ٧٤٨ هـ) حافظ مؤرخ دمشق.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "القاهرة",
+          "placeEn": "Cairo",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "rank": 2,
+          "fields": [
+            "الفقه والشروح",
+            "التاريخ والمصنفات"
+          ],
+          "representatives": [
+            {
+              "personId": "lt_dr_148_2779",
+              "name": "تقي الدين السبكي"
+            }
+          ],
+          "why": "اكتملت مدارس القاهرة المملوكية ومنها مدرسة السلطان حسن (٧٦٤هـ)، وبرع فيها السبكي وابن خلدون.",
+          "whyEn": "Cairo's Mamluk colleges including Sultan Hasan Madrasa (764H) and al-Subki's circles.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 4,
+              "page": 302,
+              "quote": "تقي الدين علي بن عبد الكافي السبكي استوطن القاهرة وولي قضاء الشام.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "غرناطة",
+          "placeEn": "Granada",
+          "lat": 37.1773,
+          "lng": -3.5986,
+          "rank": 3,
+          "fields": [
+            "المقاصد وأصول الفقه",
+            "القراءات"
+          ],
+          "representatives": [],
+          "why": "آخر حواضر العلم الأندلسي، وفيها ألّف الإمام الشاطبي (ت ٧٩٠هـ) «الموافقات» في المقاصد.",
+          "whyEn": "Last major Andalusi scholarly seat; home to al-Shatibi (d. 790H), author of al-Muwafaqat.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 75,
+              "quote": "إبراهيم بن موسى اللخمي الغرناطي الشاطبي (ت ٧٩٠ هـ): أصولي حافظ من أهل غرناطة صاحب الموافقات.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "سمرقند",
+          "placeEn": "Samarkand",
+          "lat": 39.6542,
+          "lng": 66.9597,
+          "rank": 4,
+          "fields": [
+            "البلاغة والأصول",
+            "العقلية"
+          ],
+          "representatives": [],
+          "why": "مركز الدولة التيمورية العلمي؛ درس فيها سعد الدين التفتازاني (ت ٧٩٣هـ).",
+          "whyEn": "Timurid center of rhetoric and theology anchored by al-Taftazani (d. 793H).",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 7,
+              "page": 219,
+              "quote": "مسعود بن عمر التفتازاني (٧١٢ - ٧٩٣ هـ) أقام بسمرقند وتوفي فيها.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 9,
+      "centers": [
+        {
+          "place": "القاهرة",
+          "placeEn": "Cairo",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "rank": 1,
+          "fields": [
+            "شروح الصحيح",
+            "التراجم والطبقات",
+            "الحديث"
+          ],
+          "representatives": [
+            {
+              "personId": "lt_dw_1107",
+              "name": "الحافظ ابن حجر العسقلاني"
+            }
+          ],
+          "why": "القرن الذهبي للقاهرة المملوكية بقيادة أمير المؤمنين في الحديث ابن حجر العسقلاني صاحب «فتح الباري».",
+          "whyEn": "Golden age of Cairene hadith scholarship under al-Hafiz Ibn Hajar al-'Asqalani (d. 852H).",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 178,
+              "quote": "أحمد بن علي بن حجر العسقلاني (٧٧٣ - ٨٥٢ هـ): مولده ووفاته بالقاهرة، وأصبح حافظ الإسلام في عصره.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "دمشق",
+          "placeEn": "Damascus",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "rank": 2,
+          "fields": [
+            "القراءات العشر",
+            "الفقه الحنبلي"
+          ],
+          "representatives": [
+            {
+              "personId": "ibn_jazari",
+              "name": "ابن الجزري"
+            },
+            {
+              "personId": "abd_allah_ibn_muflih",
+              "name": "شرف الدين ابن مفلح"
+            }
+          ],
+          "why": "أنشأ فيها ابن الجزري (ت ٨٣٣هـ) دار القرآن وحرّر القراءات العشر في النشر والطيبة.",
+          "whyEn": "Seat of Ibn al-Jazari's Dar al-Qur'an and the codification of the Ten Readings.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 7,
+              "page": 45,
+              "quote": "ابن الجزري (٧٥١ - ٨٣٣ هـ): ولد ونشأ في دمشق وابتنى فيها مدرسة سماها دار القرآن.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "سمرقند",
+          "placeEn": "Samarkand",
+          "lat": 39.6542,
+          "lng": 66.9597,
+          "rank": 3,
+          "fields": [
+            "اللغة والفلسفة",
+            "الفلك والرياضيات"
+          ],
+          "representatives": [],
+          "why": "مركز المدارس السمرقندية حيث درّس الشريف الجرجاني (ت ٨١٦هـ) والعلماء القادمون من الغرب الإسلامي.",
+          "whyEn": "Timurid Samarkand academies led by al-Sharif al-Jurjani (d. 816H).",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 5,
+              "page": 7,
+              "quote": "علي بن محمد المعروف بالشريف الجرجاني (٧٤٠ - ٨١٦ هـ) رحل إلى سمرقند.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 10,
+      "centers": [
+        {
+          "place": "القاهرة",
+          "placeEn": "Cairo",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "rank": 1,
+          "fields": [
+            "التفسير والحديث",
+            "موسوعات العلوم",
+            "الأزهر"
+          ],
+          "representatives": [
+            {
+              "personId": "lt_sh_7011",
+              "name": "جلال الدين السيوطي"
+            }
+          ],
+          "why": "حاضرة الموسوعات الإسلامية مع السيوطي (ت ٩١١هـ) وزكريا الأنصاري والسخاوي (ت ٩٠٢هـ) والقسطلاني.",
+          "whyEn": "Encyclopedic hub of al-Suyuti (d. 911H), Zakariyya al-Ansari, and al-Qastallani.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 3,
+              "page": 301,
+              "quote": "عبد الرحمن بن أبي بكر السيوطي (٨٤٩ - ٩١١ هـ): إمام حافظ مؤرخ أديب.",
+              "book": "الأعلام للزركلي"
+            },
+            {
+              "part": 1,
+              "page": 232,
+              "quote": "أحمد بن محمد القسطلاني (٨٥١ - ٩٢٣ هـ): مولده ووفاته في القاهرة.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "دمشق",
+          "placeEn": "Damascus",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "rank": 2,
+          "fields": [
+            "الفقه الحنبلي",
+            "التاريخ والمدارس"
+          ],
+          "representatives": [
+            {
+              "personId": "ibn_mubarrad",
+              "name": "ابن المبرد"
+            },
+            {
+              "personId": "askari",
+              "name": "الشهاب العسكري"
+            }
+          ],
+          "why": "الصالحية بدمشق ومشيخة الحنابلة مع ابن المبرد والشهاب العسكري، وبها أُلّف الدارس في تاريخ المدارس.",
+          "whyEn": "Damascene Salihiyya scholarly quarter represented by Ibn al-Mibrad and al-Nu'aymi.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 3,
+              "quote": "تاريخ مدارس دمشق ودور الحديث والقرآن فيها في القرن العاشر الهجري.",
+              "book": "الدارس في تاريخ المدارس - النعيمي"
+            }
+          ]
+        },
+        {
+          "place": "مكة المكرمة",
+          "placeEn": "Makkah",
+          "lat": 21.4225,
+          "lng": 39.8262,
+          "rank": 3,
+          "fields": [
+            "الفقه الشافعي",
+            "المجاورة العلمية"
+          ],
+          "representatives": [],
+          "why": "مقصد علماء الشافعية والحنابلة للمجاورة والتدريس بالحرم مثل ابن حجر الهيتمي (ت ٩٧٤هـ).",
+          "whyEn": "Center of pilgrimage residency scholarship exemplified by Ibn Hajar al-Haytami.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 234,
+              "quote": "ابن حجر الهيتمي (٩٠٩ - ٩٧٤ هـ) استقر بمكة وأفتى ودرّس.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 11,
+      "centers": [
+        {
+          "place": "القاهرة",
+          "placeEn": "Cairo",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "rank": 1,
+          "fields": [
+            "الشروح الفقهية",
+            "الأزهر",
+            "الحديث"
+          ],
+          "representatives": [],
+          "why": "تصدر الأزهر للعلوم الشرعية واللغة في العهد العثماني مع البهوتي (ت ١٠٥١هـ) والخفاجي (ت ١٠٦٩هـ) والرملي.",
+          "whyEn": "Al-Azhar's Ottoman apex with al-Buhuti (d. 1051H), al-Khafaji, and al-Ramli.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 7,
+              "page": 307,
+              "quote": "منصور بن يونس البهوتي (١٠٠٠ - ١٠٥١ هـ): شيخ الحنابلة بمصر في عصره وصاحب الروض المربع.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "دمشق",
+          "placeEn": "Damascus",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "rank": 2,
+          "fields": [
+            "المتون الحنبلية",
+            "التراجم"
+          ],
+          "representatives": [
+            {
+              "personId": "lt_ts_2771",
+              "name": "ابن العماد الحنبلي"
+            }
+          ],
+          "why": "حركة تدوين التاريخ والتراجم بدمشق مع ابن العماد صاحب «شذرات الذهب» (ت ١٠٨٩هـ) والمحبي.",
+          "whyEn": "Biographical and Hanbali legal scholarship anchored by Ibn al-'Imad (d. 1089H).",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 3,
+              "page": 290,
+              "quote": "عبد الحي بن أحمد ابن العماد العكري (١٠٣٢ - ١٠٨٩ هـ) صاحب شذرات الذهب.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "المدينة المنورة وأشيقر (نجد)",
+          "placeEn": "Madinah & Ushaiqir",
+          "lat": 25.335,
+          "lng": 45.22,
+          "rank": 3,
+          "fields": [
+            "الإفتاء الحنبلي",
+            "التعليم الشرعي"
+          ],
+          "representatives": [
+            {
+              "personId": "ibn_ismail_ushayqir",
+              "name": "محمد بن إسماعيل الأشيقري"
+            },
+            {
+              "personId": "sulayman_ibn_ali",
+              "name": "سليمان بن علي آل مشرف"
+            }
+          ],
+          "why": "حلقات القضاء والتدريس النجدية بالعيينة وأشيقر إلى جانب حلقات المسجد النبوي بالمدينة.",
+          "whyEn": "Early Najdi scholarly lineage in Ushaiqir and 'Uyayna alongside Madinan circles.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 17,
+              "quote": "نشاط علماء أشيقر والعيينة في التدريس والإفتاء قبل قيام الدعوة الإصلاحية.",
+              "book": "مشاهير علماء نجد وغيرهم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 12,
+      "centers": [
+        {
+          "place": "الدرعية ونجد",
+          "placeEn": "Diriyah & Najd",
+          "lat": 24.7342,
+          "lng": 46.5753,
+          "rank": 1,
+          "fields": [
+            "العقيدة والتوحيد",
+            "الدعوة الإصلاحية"
+          ],
+          "representatives": [
+            {
+              "personId": "qusayyir",
+              "name": "أحمد القصير"
+            },
+            {
+              "personId": "abd_wahhab_sulayman",
+              "name": "عبد الوهاب بن سليمان"
+            }
+          ],
+          "why": "إرهاصات الإصلاح العقدي بنجد وميثاق الدرعية (١١٥٧هـ) الذي قامت عليه الدولة السعودية الأولى.",
+          "whyEn": "Najdi creed revival leading to the 1157H Diriyah Pact and First Saudi State.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 280,
+              "quote": "ظهرت في نجد دعوة الشيخ محمد بن عبد الوهاب وآزره فيها أمير الدرعية محمد بن سعود.",
+              "book": "موجز التاريخ الإسلامي - أحمد معمور العسيري"
+            }
+          ]
+        },
+        {
+          "place": "دهلي (الهند)",
+          "placeEn": "Delhi",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "rank": 2,
+          "fields": [
+            "علم الحديث",
+            "المدرسة الرحيمية"
+          ],
+          "representatives": [],
+          "why": "نهضة الحديث في شبه القارة الهندية بالمدرسة الرحيمية على يد الشاه ولي الله الدهلوي (ت ١١٧٦هـ).",
+          "whyEn": "Hadith revival in India led by Shah Waliullah al-Dihlawi (d. 1176H).",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 149,
+              "quote": "أحمد بن عبد الرحيم الدهلوي شاه ولي الله (١١١٠ - ١١٧٦ هـ): أحيا الله به الحديث والسنة بالهند.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "صنعاء وزبيد",
+          "placeEn": "Sana'a & Zabid",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "rank": 3,
+          "fields": [
+            "الحديث وشروح البلوغ",
+            "التحقيق"
+          ],
+          "representatives": [],
+          "why": "مدرسة الصنعاني (ت ١١٨٢هـ) صاحب «سبل السلام» في الحديث والتحقيق الاجتهادي باليمن.",
+          "whyEn": "Yemeni hadith revival under al-San'ani (d. 1182H), author of Subul al-Salam.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 6,
+              "page": 38,
+              "quote": "محمد بن إسماعيل الأمير الصنعاني (١٠٩٩ - ١١٨٢ هـ): مجتهد من بيت الإمامة في اليمن.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "دمشق والقاهرة",
+          "placeEn": "Damascus & Cairo",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "rank": 4,
+          "fields": [
+            "العلوم الشرعية والأدب",
+            "الحديث"
+          ],
+          "representatives": [
+            {
+              "personId": "lt_ts_2810",
+              "name": "عبد الباقي البعلي"
+            }
+          ],
+          "why": "استمرار حلقات الأزهر والمدارس الدمشقية مع عبد الغني النابلسي (ت ١١٤٣هـ) ومرتضى الزبيدي.",
+          "whyEn": "Continuation of Levantine and Azhari commentary tradition.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 4,
+              "page": 32,
+              "quote": "عبد الغني النابلسي (١٠٥٠ - ١١٤٣ هـ) استقر في دمشق ودرّس وصنف.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 13,
+      "centers": [
+        {
+          "place": "الدرعية والرياض",
+          "placeEn": "Diriyah & Riyadh",
+          "lat": 24.6333,
+          "lng": 46.7167,
+          "rank": 1,
+          "fields": [
+            "العقيدة",
+            "القضاء والإفتاء",
+            "الإصلاح"
+          ],
+          "representatives": [
+            {
+              "personId": "miaw",
+              "name": "الشيخ محمد بن عبد الوهاب"
+            },
+            {
+              "personId": "abd_rahman_hasan",
+              "name": "عبد الرحمن بن حسن آل الشيخ"
+            },
+            {
+              "personId": "abd_latif",
+              "name": "عبد اللطيف بن عبد الرحمن"
+            }
+          ],
+          "why": "مركز الدعوة السلفية في عهد الإمام محمد بن عبد الوهاب (ت ١٢٠٦هـ) وتلاميذه وحلقات الرياض في الدولة السعودية الثانية.",
+          "whyEn": "Heart of Najdi scholarly revival from Shaykh Muhammad b. 'Abd al-Wahhab through the Second Saudi State.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 6,
+              "page": 257,
+              "quote": "محمد بن عبد الوهاب (١١١٥ - ١٢٠٦ هـ): زعيم النهضة الدينية الإصلاحية الحديثة في جزيرة العرب.",
+              "book": "الأعلام للزركلي"
+            },
+            {
+              "part": 1,
+              "page": 61,
+              "quote": "فأخذ الشيخ عبد الرحمن بن حسن ينشر العلم ويناصح أهل نجد.",
+              "book": "مشاهير علماء نجد وغيرهم"
+            }
+          ]
+        },
+        {
+          "place": "صنعاء",
+          "placeEn": "Sana'a",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "rank": 2,
+          "fields": [
+            "الفقه المقارن",
+            "التفسير",
+            "الاجتهاد"
+          ],
+          "representatives": [],
+          "why": "مدرسة الإمام الشوكاني (ت ١٢٥٠هـ) وقضاته وتلامذته في الحديث والاجتهاد.",
+          "whyEn": "Center of Imam al-Shawkani's (d. 1250H) school of comparative fiqh and hadith.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 6,
+              "page": 298,
+              "quote": "محمد بن علي الشوكاني (١١٧٣ - ١٢٥٠ هـ): فقيه مجتهد من كبار علماء اليمن بصنعاء.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "القاهرة ودمشق وبغداد",
+          "placeEn": "Cairo, Damascus & Baghdad",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "rank": 3,
+          "fields": [
+            "التفسير والحواشي",
+            "التاريخ"
+          ],
+          "representatives": [],
+          "why": "ازدهار التحقيق والحواشي الفقهية والتفسير مع الجبرتي بالقاهرة وابن عابدين بدمشق والآلوسي ببغداد.",
+          "whyEn": "Anchored by al-Jabarti in Cairo, Ibn 'Abidin in Damascus, and al-Alusi in Baghdad.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 6,
+              "page": 42,
+              "quote": "محمد أمين ابن عابدين الدمشقي (١١٩٨ - ١٢٥٢ هـ) فقيه الديار الشامية.",
+              "book": "الأعلام للزركلي"
+            },
+            {
+              "part": 7,
+              "page": 176,
+              "quote": "محمود شهاب الدين الآلوسي (١٢١٧ - ١٢٧٠ هـ) مفسر ومجدد من أهل بغداد.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "ديوبند والهند",
+          "placeEn": "Deoband & North India",
+          "lat": 29.9667,
+          "lng": 77.55,
+          "rank": 4,
+          "fields": [
+            "علوم الحديث",
+            "التعليم الشرعي الأوقافي"
+          ],
+          "representatives": [],
+          "why": "تأسست دار العلوم ديوبند عام ١٢٨٣هـ لإحياء تدريس الصحاح والعلوم الشرعية بالهند.",
+          "whyEn": "Founding of Dar al-'Ulum Deoband (1283H) preserving classical hadith studies in India.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 7,
+              "page": 1068,
+              "quote": "أسس الشيخ الحاج عابد حسين الديوبندي المدرسة الإسلامية بديوبند فاستحسنها محمد قاسم النانوتوي.",
+              "book": "نزهة الخواطر وبهجة المسامع والنواظر - عبد الحي الحسني"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "century": 14,
+      "centers": [
+        {
+          "place": "الرياض وعنيزة والقصيم",
+          "placeEn": "Riyadh & Qassim",
+          "lat": 24.7136,
+          "lng": 46.6753,
+          "rank": 1,
+          "fields": [
+            "التفسير والفقه",
+            "المعاهد والكليات",
+            "الإفتاء"
+          ],
+          "representatives": [
+            {
+              "personId": "saadi",
+              "name": "عبد الرحمن بن ناصر السعدي"
+            },
+            {
+              "personId": "muhammad_ibrahim",
+              "name": "محمد بن إبراهيم آل الشيخ"
+            },
+            {
+              "personId": "salih_uthman_qadi",
+              "name": "صالح بن عثمان القاضي"
+            }
+          ],
+          "why": "تحولت حلقات الرياض وعنيزة إلى كليات وجامعات شرعية (المعهد العلمي ١٣٧١هـ، كلية الشريعة ١٣٧٣هـ، جامعة الإمام ١٣٩٤هـ).",
+          "whyEn": "Halaqat in Riyadh and 'Unayzah evolved into Sharia colleges and Imam University.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 3,
+              "page": 340,
+              "quote": "عبد الرحمن بن ناصر السعدي (١٣٠٧ - ١٣٧٦ هـ): مفسر من علماء نجد بعنيزة.",
+              "book": "الأعلام للزركلي"
+            },
+            {
+              "part": 1,
+              "page": 134,
+              "quote": "الشيخ محمد بن إبراهيم آل الشيخ مفتي الديار السعودية ورئيس قضاتها.",
+              "book": "مشاهير علماء نجد وغيرهم"
+            }
+          ]
+        },
+        {
+          "place": "المدينة المنورة ومكة المكرمة",
+          "placeEn": "Madinah & Makkah",
+          "lat": 24.4672,
+          "lng": 39.6111,
+          "rank": 2,
+          "fields": [
+            "الجامعة الإسلامية",
+            "كلية الشريعة",
+            "التفسير والأصول"
+          ],
+          "representatives": [],
+          "why": "شهد الحرمان تأسيس كلية الشريعة بمكة (١٣٦٩هـ) والجامعة الإسلامية بالمدينة (١٣٨١هـ) وحلقات الشيخ الشنقيطي (ت ١٣٩٣هـ).",
+          "whyEn": "Haramayn campuses anchored by the Islamic University of Madinah (1381H) and Shaykh al-Shinqiti (d. 1393H).",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 280,
+              "quote": "ولما أنشئت الجامعة الإسلامية بالمدينة المنورة كان الشيخ محمد الأمين الشنقيطي (ت ١٣٩٣هـ) علماً من أعلامها.",
+              "book": "المعجم الجامع في تراجم المعاصرين"
+            }
+          ]
+        },
+        {
+          "place": "القاهرة",
+          "placeEn": "Cairo",
+          "lat": 30.0444,
+          "lng": 31.2357,
+          "rank": 3,
+          "fields": [
+            "تحقيق التراث",
+            "الحديث",
+            "المجامع"
+          ],
+          "representatives": [],
+          "why": "مركز تحقيق المخطوطات والأزهر مع المحدث أحمد محمد شاكر (ت ١٣٧٧هـ) ومحمد الخضر حسين.",
+          "whyEn": "Manuscript editing and Azhari renewal led by Ahmad Muhammad Shakir (d. 1377H).",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 1,
+              "page": 253,
+              "quote": "أحمد محمد شاكر (١٣٠٩ - ١٣٧٧ هـ): عالم بالحديث والتفسير، مولده ووفاته في القاهرة.",
+              "book": "الأعلام للزركلي"
+            }
+          ]
+        },
+        {
+          "place": "لكهنؤ وديوبند (الهند)",
+          "placeEn": "Lucknow & Deoband",
+          "lat": 26.8467,
+          "lng": 80.9462,
+          "rank": 4,
+          "fields": [
+            "دار العلوم ندوة العلماء",
+            "الحديث والأدب العربي"
+          ],
+          "representatives": [],
+          "why": "نشاط ندوة العلماء بلكهنؤ ودار العلوم ديوبند في تعليم السنة واللغة العربية عبر الهند.",
+          "whyEn": "Nadwat al-'Ulama and Deoband sustained Arabic and hadith scholarship in India.",
+          "certainty": "sure",
+          "citations": [
+            {
+              "part": 8,
+              "page": 1241,
+              "quote": "دار العلوم التي أسسها أعضاء ندوة العلماء بلكهنؤ.",
+              "book": "نزهة الخواطر وبهجة المسامع والنواظر - عبد الحي الحسني"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
