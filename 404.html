@@ -4,6 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#070B12" />
+    <script>
+      (function () {
+        var p = location.pathname;
+        var ms = p.match(/^(.*?)\/s\/scholar\/([^/]+)\/?$/);
+        if (ms) {
+          location.replace((ms[1] || '') + '/#/scholar/' + ms[2] + location.search);
+          return;
+        }
+        var me = p.match(/^(.*?)\/s\/event\/([^/]+)\/?$/);
+        if (me) {
+          location.replace((me[1] || '') + '/#/map/e/' + me[2] + location.search);
+          return;
+        }
+        var msRoot = p.match(/^(.*?)\/s\/?$/);
+        if (msRoot) {
+          location.replace((msRoot[1] || '') + '/' + location.search);
+        }
+      })();
+    </script>
     <title>شجرة العلم — خريطة وتاريخ انتقال العلم الشرعي</title>
     <meta
       name="description"
@@ -28,7 +47,7 @@
     />
     <meta name="twitter:image" content="https://shajarat.malakoot.info/art/era-nubuwwa.webp" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/assets/next-B9F5HMsw.js"></script>
+    <script type="module" crossorigin src="/assets/next-DDfnDMP3.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-ZV8oqH-a.js">
     <link rel="modulepreload" crossorigin href="/assets/arabic-Cea72jm5.js">
     <link rel="stylesheet" crossorigin href="/assets/next-Ck7Gm8Vy.css">

@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "8TGC8QFYNS.info.malakoot.shajarat",
+        "appIDs": [
+          "8TGC8QFYNS.info.malakoot.shajarat"
+        ],
+        "components": [
+          {
+            "/": "/s/*",
+            "comment": "Shared scholars and events (/s/scholar/<id>, /s/event/<id>) open in Shajarat al-Ilm app only"
+          }
+        ],
+        "paths": [
+          "/s/*"
+        ]
+      }
+    ]
+  }
+}
